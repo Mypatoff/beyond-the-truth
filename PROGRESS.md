@@ -39,7 +39,7 @@ On 2026-12-24 the author told the sessions to build according to the plan.
 
 - Not yet tried: importing the exported pack into a launcher, a dedicated server, two players, anyone joining a server.
 - Dying drops the practice sword (keeping items is step 1.8), and a despawned one is not given back. Its texture is a placeholder.
-- Do not use `packwiz curseforge export` yet: it copies other people's mod files into the zip (`pack/README.md`).
+- Export for CurseForge with `python3 pack/curseforge.py export`, never with packwiz's own command, which copies other people's mod files into the zip (`pack/README.md`).
 - FTB Quests, The Twilight Forest and MineColonies are on CurseForge only.
 - The Aether brings the Accessories slot mod; prefer it over Curios.
 - Who makes the creature models is undecided. Needed before Stage 2's bosses.
@@ -48,6 +48,7 @@ On 2026-12-24 the author told the sessions to build according to the plan.
 
 Newest first.
 
+- **2026-12-24:** the CurseForge export (PR #13) merged. It holds links, not mod files. Importing or uploading it is untried.
 - **2026-12-24:** the measuring tool merged (PR #12). No numbers yet.
 - **2026-12-24:** server setup (PR #10) and a log message fix (PR #11) merged. A wrong or missing `kill_mark.json` was checked: it is logged and the default is used.
 - **2026-12-24:** automatic builds merged (PR #9).
