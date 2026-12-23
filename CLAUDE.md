@@ -79,5 +79,4 @@ Run these inside `mod/`. Gradle downloads a Java 21 JDK itself if none is instal
 | `./gradlew build` | Builds the mod; the file lands in `mod/build/libs/` |
 | `./gradlew runClient` | Starts the game with the mod |
 | `./gradlew runServer` | Starts a server without a window (not tried yet; step 0.9) |
-
-Tests come in step 0.10.
+| `./gradlew runGameTestServer` | Runs the tests inside a real world, with no window, and stops |
