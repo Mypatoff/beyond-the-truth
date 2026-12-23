@@ -14,6 +14,8 @@ go install github.com/packwiz/packwiz@latest   # puts it in ~/go/bin
 | `mods/*.pw.toml` | One mod each: file, download link, checksum, and whether the client, the server or both need it |
 | `index.toml` | The list of files in the pack, written by packwiz |
 | `sync-mods.py` | Puts the pack's mods into a game folder |
+| `setup-server.py` | Sets up a dedicated server folder |
+| `JOIN.md` | How to set up a server, and how a friend joins |
 
 ## Change it
 
@@ -28,6 +30,8 @@ packwiz refresh                       # after editing any file by hand
 Add a line to `MODS.md` with the reason whenever a mod comes or goes.
 
 ## Play it
+
+For a server and friends, see `JOIN.md`. To play by yourself:
 
 From the mod project, with our mod loaded beside the pack:
 
