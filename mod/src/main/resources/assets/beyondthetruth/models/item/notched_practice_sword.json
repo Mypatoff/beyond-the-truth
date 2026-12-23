@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "beyondthetruth:item/notched_practice_sword"
+  }
+}

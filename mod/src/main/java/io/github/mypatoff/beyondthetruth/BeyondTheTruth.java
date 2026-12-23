@@ -1,8 +1,10 @@
 package io.github.mypatoff.beyondthetruth;
 
 import com.mojang.logging.LogUtils;
+import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
+import net.neoforged.neoforge.common.NeoForge;
 import org.slf4j.Logger;
 
 /**
@@ -17,11 +19,17 @@ public final class BeyondTheTruth {
 
     private static final Logger LOGGER = LogUtils.getLogger();
 
-    /** NeoForge passes in whatever the constructor asks for, here the description of our own mod. */
-    public BeyondTheTruth(ModContainer container) {
+    /** NeoForge passes in whatever the constructor asks for, here two things. */
+    public BeyondTheTruth(IEventBus modBus, ModContainer container) {
         LOGGER.info("{} {} is loaded",
                 container.getModInfo().getDisplayName(),
                 container.getModInfo().getVersion());
+
+        // The mod bus carries events about loading; NeoForge.EVENT_BUS carries what happens in the game.
+        // addListener is Java's version of C#'s += on an event.
+        ModItems.ITEMS.register(modBus);
+        modBus.addListener(ModItems::addToCreativeTabs);
+        NeoForge.EVENT_BUS.addListener(StartingItems::onPlayerJoin);
 
         JavaExercises.run(); // Step 0.2
     }

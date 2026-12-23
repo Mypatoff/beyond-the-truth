@@ -142,6 +142,8 @@ The exact mods, their versions and licences are in `pack/MODS.md`, checked in St
 
 **E12. Minecraft's own enchanting stays as it is.** (Claude) We add nothing to it and do not balance around it.
 
+**E13. The practice sword hits like a stone sword and cannot be lost to wear or fire.** (Claude) It never breaks and does not burn in lava, because it is one of the five things the story rests on. Its damage is a starting value.
+
 ## F. Aura and mana
 
 **F1. The rank table in `STORY.md` stands as written.** (Author) Strike and block at aura rank 1 are the melee mod's attacks and Minecraft's shield.
@@ -294,3 +296,4 @@ The cost is small on purpose. Late joiners in a high-rank world will fall often.
 - **2026-12-24, mod check:** A5 now points to `pack/MODS.md` and names the mods chosen where there was a choice.
 - **2026-12-24, step 0.1:** A15 added when the mod project was created.
 - **2026-12-24, step 0.4:** A16 added when the pack was defined.
+- **2026-12-24, step 0.6:** E13 added with the practice sword.
