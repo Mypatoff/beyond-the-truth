@@ -16,6 +16,7 @@ go install github.com/packwiz/packwiz@latest   # puts it in ~/go/bin
 | `sync-mods.py` | Puts the pack's mods into a game folder |
 | `setup-server.py` | Sets up a dedicated server folder |
 | `JOIN.md` | How to set up a server, and how a friend joins |
+| `bench/` | Measures speed and memory on this computer |
 
 ## Change it
 
@@ -28,6 +29,16 @@ packwiz refresh                       # after editing any file by hand
 ```
 
 Add a line to `MODS.md` with the reason whenever a mod comes or goes.
+
+## Measure it
+
+At the end of every stage, when you are leaving the computer for half an hour:
+
+```sh
+python3 pack/bench/run.py             # from the repository root
+```
+
+Plug the laptop in and keep the lid open. It opens the game full screen three times, plays by itself and writes the numbers to the `results.txt` it names at the end. During the second run the test world is open to your local network without a password check.
 
 ## Play it
 
