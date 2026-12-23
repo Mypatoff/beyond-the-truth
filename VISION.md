@@ -49,7 +49,7 @@ Friends who like RPG modpacks: a campaign of bosses inside a sandbox, deep build
 
 - **One developer,** new to game development, who knows C# and Go and learns by reading code. Mods are written in Java, which is close to C#. Work comes in small steps that can each be read and understood.
 - **The reference machine is a laptop:** i5-1235U, Intel Iris Xe graphics, 16 GB RAM. Target: 60 fps at 1080p with a render distance of 10 chunks, running the pack and hosting for four players.
-- **Free.** Minecraft's rules do not allow mods to be sold. The mod and the pack are published free of charge.
+- **Free.** Minecraft's rules do not allow mods to be sold. The game is not published: it is for the author and their friend (`DECISIONS.md` A17).
 - **Our own work is original.** The story, names, bosses, textures and text in our mod are ours. We do not copy assets or text from Minecraft, from other mods or from the pack that inspired the design; we depend on other mods, we do not take from them.
 - **Open source** under the GPL. The story, names, art and text stay the author's.
 - **Content is data.** Curses, races, abilities, traits and ranks are data files, so the game can keep growing without rewriting code.
@@ -68,7 +68,7 @@ The project is planned as a series of releases, each complete in itself:
 
 1. A lean pack that friends can join, with our mod loaded (Stage 0).
 2. A night in Lowmere worth replaying (Stage 1).
-3. All of Act 1 on a server (Stage 2). The first public release.
+3. All of Act 1 on a server (Stage 2). The first big version to play with a friend.
 4. The whole story with its three endings (Stage 6).
 5. The Void (Stage 7).
 6. Holds, dragons and the rest.

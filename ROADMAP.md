@@ -27,7 +27,7 @@ At 10 hours a day:
 |---|---|
 | Stage 0: a lean pack with our mod loaded | 2 to 3 weeks |
 | Stage 1: a night in Lowmere | 2 months |
-| Stage 2: all of Act 1, first public release | 4 months |
+| Stage 2: all of Act 1 | 4 months |
 | Stage 6: the whole story | 12 to 13 months |
 | Stage 7: the Void | about 14 months |
 | Stage 10: version 1.0 | about 18 months |
@@ -58,10 +58,10 @@ When the author first asked about a mod, the estimate for Act 1 was two to three
 
 ### Stage 2: The road
 
-- **Goal:** all of Act 1, released to the public as an early version.
+- **Goal:** all of Act 1, played by the author and their friend.
 - **Playable at the end:** a group plays from the Hound to Bishop Brood: both houses' lands, ranks to 3 with the choice of element, elites with traits, three races, the quest book, Captain Dorran, Bishop Brood, the first sword awakening.
 - **Built:** ranks 2 and 3, elites and cores, story structures and where they appear, people and dialogue, quests, two bosses, race choice, four more curses, the server pack and a guide.
-- **Learned:** world generation, models and animation, screens and menus, tests that run inside the game, publishing.
+- **Learned:** world generation, models and animation, screens and menus, tests that run inside the game.
 - **Main risk:** the first modelled creatures and bosses take longer than the code.
 - **Size:** 8 to 10 weeks.
 - **Detail:** `stages/stage-02.md`

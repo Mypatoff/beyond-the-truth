@@ -41,7 +41,7 @@ The exact mods, their versions and licences are in `pack/MODS.md`, checked in St
 
 **A8. Open source under GPL-3.0-or-later.** (Author) The mod's code and data files are under the GPL. The story, names, quest text, textures, models and sound stay the author's, all rights reserved, under a separate notice.
 
-**A9. Free.** (Claude, following Minecraft's rules) Mods may not be sold. The mod and the pack are published free on the usual mod sites. This settles the "free or paid" question.
+**A9. Free.** (Claude, following Minecraft's rules) Mods may not be sold. The mod and the pack are published free on the usual mod sites. This settles the "free or paid" question. **No public release is planned: see A17.**
 
 **A10. We depend on other mods; we do not copy from them.** (Author for the principle) No code, textures, models, names or text from Minecraft, from other mods or from the inspiring pack go into our mod. The pack lists other mods so that players download them from their own pages, which their authors allow.
 
@@ -64,6 +64,8 @@ The exact mods, their versions and licences are in `pack/MODS.md`, checked in St
 **A15. Java package `io.github.mypatoff.beyondthetruth`.** (Claude) Java names packages after a web address the author controls, and the GitHub account is the one we have. Changing it later only renames folders.
 
 **A16. The pack is kept with packwiz.** (Claude) One small text file per mod, so the pack lives in git and holds no mod files. packwiz is a small Go program that exports for the mod sites. The mods' own settings are left as they are until there is a reason to change one. This is a choice of tool, so the author can overrule it.
+
+**A17. The game is for the author and their friend; no public release.** (Author, 2026-12-24) Sharing it online gives the author nothing. Each stage still ends with something the two of them can play. Publishing work (mod site pages, a public release) is dropped from the plan.
 
 ## B. How the mod is built
 
@@ -297,3 +299,4 @@ The cost is small on purpose. Late joiners in a high-rank world will fall often.
 - **2026-12-24, step 0.1:** A15 added when the mod project was created.
 - **2026-12-24, step 0.4:** A16 added when the pack was defined.
 - **2026-12-24, step 0.6:** E13 added with the practice sword.
+- **2026-12-24, no publishing:** the author said the game will not be shared publicly. A17 added; the public release left the roadmap.

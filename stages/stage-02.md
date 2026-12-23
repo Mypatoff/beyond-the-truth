@@ -6,7 +6,7 @@ This file is a first draft. It will be rewritten when Stage 1 ends. Expect the o
 
 ## Goal
 
-All of Act 1 from `STORY.md`, released to the public as an early version of the pack.
+All of Act 1 from `STORY.md`, as a version of the pack the author and their friend can play.
 
 ## Playable at the end
 
@@ -60,7 +60,7 @@ A group of friends chooses races, lives through the night the ring cracks, and p
 
 **2.18 Play it, measure it.** A full play of Act 1 with friends. The laptop budget.
 
-**2.19 First public release.** Pages on the mod sites, marked as an early version, under the name Beyond The Truth.
+**2.19 The friend's copy.** The pack and our mod packaged so the friend can install them, under the name Beyond The Truth. No public release (`DECISIONS.md` A17).
 
 ## Finished when
 
