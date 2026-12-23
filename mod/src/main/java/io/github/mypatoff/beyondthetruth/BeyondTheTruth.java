@@ -22,5 +22,7 @@ public final class BeyondTheTruth {
         LOGGER.info("{} {} is loaded",
                 container.getModInfo().getDisplayName(),
                 container.getModInfo().getVersion());
+
+        JavaExercises.run(); // Step 0.2
     }
 }
