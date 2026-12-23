@@ -37,6 +37,11 @@ final class KillCounter {
     }
 
     private static void send(ServerPlayer player) {
+        // Not every ServerPlayer has a screen behind it: tests and other mods make stand-ins,
+        // and sending our message to one is an error.
+        if (!player.connection.hasChannel(KillCountPayload.TYPE)) {
+            return;
+        }
         PacketDistributor.sendToPlayer(player, new KillCountPayload(player.getData(ModData.KILLS)));
     }
 }
