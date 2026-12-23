@@ -20,7 +20,7 @@ Three sessions work on this at once. Each step is one pull request into `main`.
 
 ## Waiting on the author
 
-- **The measurement (0.5):** the author will say when they are going to sleep.
+- **The measurement (0.5):** the author will say when they are going to sleep. The tool is ready (`python3 pack/bench/run.py`, about 25 minutes, Linux); it has never run in the game.
 - **Minecraft's EULA,** which the author has to accept before a server can run (0.9).
 - **How a friend reaches the server:** same network, a router port forward, or a private network program (`pack/JOIN.md`). The server only lets in paid Java Edition accounts.
 - Not blocking: open `mod/` in IntelliJ and check that it imports (`notes/step-0.1.md`). Java 21 and IntelliJ are installed.
@@ -48,6 +48,7 @@ On 2026-12-24 the author told the sessions to build according to the plan.
 
 Newest first.
 
+- **2026-12-24:** the measuring tool merged (PR #12). No numbers yet.
 - **2026-12-24:** server setup (PR #10) and a log message fix (PR #11) merged. A wrong or missing `kill_mark.json` was checked: it is logged and the default is used.
 - **2026-12-24:** automatic builds merged (PR #9).
 - **2026-12-24:** steps 0.6, 0.7, 0.8 and 0.10 merged (PRs #5 to #8).
