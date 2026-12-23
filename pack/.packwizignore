@@ -1,0 +1,6 @@
+*.md
+/dev/
+*.sh
+*.zip
+*.mrpack
+*.py

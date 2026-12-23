@@ -63,6 +63,8 @@ The exact mods, their versions and licences are in `pack/MODS.md`, checked in St
 
 **A15. Java package `io.github.mypatoff.beyondthetruth`.** (Claude) Java names packages after a web address the author controls, and the GitHub account is the one we have. Changing it later only renames folders.
 
+**A16. The pack is kept with packwiz.** (Claude) One small text file per mod, so the pack lives in git and holds no mod files. packwiz is a small Go program that exports for the mod sites. The mods' own settings are left as they are until there is a reason to change one. This is a choice of tool, so the author can overrule it.
+
 ## B. How the mod is built
 
 **B1. The server decides; the client shows.** (Claude) Every rule runs on the server: ranks, damage, curses, world rank, story. The client sends what the player wants to do and draws what the server reports. Minecraft works this way already, and following it keeps the mod correct in multiplayer from the first day.
@@ -291,3 +293,4 @@ The cost is small on purpose. Late joiners in a high-rank world will fall often.
 - **2026-12-24, title:** the author named the game Beyond The Truth. A13 and A14 were added and the title left the open list.
 - **2026-12-24, mod check:** A5 now points to `pack/MODS.md` and names the mods chosen where there was a choice.
 - **2026-12-24, step 0.1:** A15 added when the mod project was created.
+- **2026-12-24, step 0.4:** A16 added when the pack was defined.

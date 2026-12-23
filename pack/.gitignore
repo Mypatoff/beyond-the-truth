@@ -1,0 +1,5 @@
+# never commit mod files or exported packs
+*.jar
+*.mrpack
+*.zip
+__pycache__/
