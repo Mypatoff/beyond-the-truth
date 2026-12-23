@@ -5,7 +5,7 @@ The one place that records where the work stands. Update it every session (see `
 ## Now
 
 - **Stage:** 0, Foundations (`stages/stage-00.md`).
-- **Step:** 0.1 to 0.4, 0.6, 0.7, 0.8 and 0.10 done. Left: 0.5 (`arm2`, at the author's bedtime) and running the server for 0.9 (prepared: `pack/setup-server.py`, `pack/JOIN.md`). Automatic builds run on every pull request and on `main`.
+- **Step:** 0.1 to 0.4, 0.6, 0.7, 0.8 and 0.10 done. Left: the hosting run of 0.5 (solo measured and within budget: `notes/stage0-step5.md`) and running the server for 0.9 (prepared: `pack/setup-server.py`, `pack/JOIN.md`). Automatic builds run on every pull request and on `main`.
 - **State:** `pack/MODS.md` names a mod for every borrowed pillar. `mod/` builds and runs on NeoForge 21.1.268; a new player gets the practice sword, the server counts monster kills and shows the number, and 4 in-game tests pass (`./gradlew runGameTestServer`). The pack in `pack/` (12 mods) runs with our mod. To play it: `python3 pack/sync-mods.py mod/run`, then `./gradlew runClient` in `mod/`. Repo: `github.com/Mypatoff/beyond-the-truth` (public).
 
 ## Who is doing what
@@ -20,7 +20,7 @@ Three sessions work on this at once. Each step is one pull request into `main`.
 
 ## Waiting on the author
 
-- **The measurement (0.5):** the author will say when they are going to sleep. The tool is ready (`python3 pack/bench/run.py`, about 25 minutes, Linux); it has never run in the game.
+- **The hosting run (0.5), planned for 2026-12-25:** `python3 pack/bench/run.py --only hosting`, about 10 minutes with the laptop untouched. Its fix (no early loading window for the second player) is untested.
 - **Minecraft's EULA,** which the author has to accept before a server can run (0.9).
 - **How a friend reaches the server:** same network, a router port forward, or a private network program (`pack/JOIN.md`). The server only lets in paid Java Edition accounts.
 - Not blocking: open `mod/` in IntelliJ and check that it imports (`notes/step-0.1.md`). Java 21 and IntelliJ are installed.
@@ -31,9 +31,13 @@ On 2026-12-24 the author told the sessions to build according to the plan.
 
 ## Next
 
-1. Step 0.5: the first measurement on the laptop.
+1. Step 0.5: the hosting run, then add its numbers to `notes/stage0-step5.md`.
 2. Step 0.9: run the server once the author accepts the EULA, and have a friend join.
 3. Then check `stages/stage-00.md` "Finished when" and write the next stage's file.
+
+## Side job, outside this repo
+
+The author also wants bugs and balance fixed in the modpack they already play with their friend. Waiting for their list. Work on a copy; keep it out of this repo.
 
 ## Known open points
 
@@ -48,6 +52,7 @@ On 2026-12-24 the author told the sessions to build according to the plan.
 
 Newest first.
 
+- **2026-12-24:** first measurement. Solo is within budget; the hosting run failed and is left for 2026-12-25.
 - **2026-12-24:** the CurseForge export (PR #13) merged. It holds links, not mod files. Importing or uploading it is untried.
 - **2026-12-24:** the measuring tool merged (PR #12). No numbers yet.
 - **2026-12-24:** server setup (PR #10) and a log message fix (PR #11) merged. A wrong or missing `kill_mark.json` was checked: it is logged and the default is used.

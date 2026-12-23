@@ -64,6 +64,11 @@ def prepare(work, role, args):
                "fullscreen": "true"}
     if role == "guest":  # as light as it can be: it shares the computer with the host
         options.update(fullscreen="false", maxFps="10", renderDistance="2")
+    if role == "guest":
+        # Its window is hidden behind the host's full screen one, and NeoForge's early
+        # loading window stalls while hidden, until the host gives up waiting. Do without it.
+        (run / "config").mkdir(exist_ok=True)
+        (run / "config/fml.toml").write_text("earlyWindowControl = false\n", encoding="utf-8")
     (run / "options.txt").write_text("".join(f"{k}:{v}\n" for k, v in options.items()), encoding="utf-8")
 
 
