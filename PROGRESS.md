@@ -5,8 +5,8 @@ The one place that records where the work stands. Update it every session (see `
 ## Now
 
 - **Stage:** 0, Foundations (`stages/stage-00.md`).
-- **Step:** 0.3 done. 0.1 (`arm1`) and 0.4 (`arm2`) in progress.
-- **State:** `pack/MODS.md` names a mod for every borrowed pillar. Nothing has been run together yet. No mod code is merged. Repo: `github.com/Mypatoff/beyond-the-truth` (public).
+- **Step:** 0.1 and 0.3 done. 0.2 (`arm1`) and 0.4 (`arm2`) in progress.
+- **State:** `pack/MODS.md` names a mod for every borrowed pillar. `mod/` builds and runs on NeoForge 21.1.268; it only logs that it loaded (see `notes/step-0.1.md`). The pack's mods have not been run together yet. Repo: `github.com/Mypatoff/beyond-the-truth` (public).
 
 ## Who is doing what
 
@@ -20,15 +20,14 @@ Three sessions work on this at once. Each step is one pull request into `main`.
 
 ## Waiting on the author
 
-Nothing. Java 21 and IntelliJ are installed (`/usr/lib/jvm/java-21-openjdk`; Java 17 and 27 are also present).
+- Not blocking: open `mod/` in IntelliJ and check that it imports (`notes/step-0.1.md`). Java 21 and IntelliJ are installed.
 
 On 2026-12-24 the author told the sessions to build according to the plan.
 
 ## Next
 
-1. Step 0.1: install Java 21 and an editor, create the mod project in `mod/` from NeoForge's template for Minecraft 1.21.1. Git and the licence files are already done.
-2. Step 0.2: the short guide to Java for someone who knows C#.
-3. Step 0.4: the pack (NeoForge 21.1.262 or newer).
+1. Step 0.2: the short guide to Java for someone who knows C#.
+2. Step 0.4: the pack (NeoForge 21.1.268, which our mod requires).
 
 ## Known open points
 
@@ -41,6 +40,7 @@ On 2026-12-24 the author told the sessions to build according to the plan.
 
 Newest first.
 
+- **2026-12-24:** step 0.1 merged (PR #2). Not yet checked: IntelliJ import, `runServer`, the Mods screen by eye.
 - **2026-12-24:** step 0.3 merged (PR #1). The dodge roll is Combat Roll.
 - **2026-12-24:** building started. Work split between three sessions (see above).
 - **2026-12-24:** the author named the game Beyond The Truth. Mod id is now `beyondthetruth`, the repo `beyond-the-truth`, the project folder `btt`.
