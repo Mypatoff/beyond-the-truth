@@ -5,7 +5,7 @@ The one place that records where the work stands. Update it every session (see `
 ## Now
 
 - **Stage:** 0, Foundations (`stages/stage-00.md`).
-- **Step:** 0.1 to 0.4, 0.6, 0.7, 0.8 and 0.10 done. Left: 0.5 (`arm2`) and 0.9 (`arm1`: automatic builds first; the server waits for the author).
+- **Step:** 0.1 to 0.4, 0.6, 0.7, 0.8 and 0.10 done. Left: 0.5 (`arm2`) and the server half of 0.9 (`arm1`). Automatic builds run on every pull request and on `main`.
 - **State:** `pack/MODS.md` names a mod for every borrowed pillar. `mod/` builds and runs on NeoForge 21.1.268; a new player gets the practice sword, the server counts monster kills and shows the number, and 4 in-game tests pass (`./gradlew runGameTestServer`). The pack in `pack/` (12 mods) runs with our mod. To play it: `python3 pack/sync-mods.py mod/run`, then `./gradlew runClient` in `mod/`. Repo: `github.com/Mypatoff/beyond-the-truth` (public).
 
 ## Who is doing what
@@ -31,7 +31,7 @@ On 2026-12-24 the author told the sessions to build according to the plan.
 ## Next
 
 1. Step 0.5: the first measurement on the laptop.
-2. Step 0.9: automatic builds, then a server and a friend.
+2. Step 0.9: prepare the server and the friends' instructions, then run it once the author accepts the EULA.
 3. Then check `stages/stage-00.md` "Finished when" and write the next stage's file.
 
 ## Known open points
@@ -47,6 +47,7 @@ On 2026-12-24 the author told the sessions to build according to the plan.
 
 Newest first.
 
+- **2026-12-24:** automatic builds merged (PR #9).
 - **2026-12-24:** steps 0.6, 0.7, 0.8 and 0.10 merged (PRs #5 to #8).
 - **2026-12-24:** steps 0.2 (PR #3) and 0.4 (PR #4) merged.
 - **2026-12-24:** step 0.1 merged (PR #2). Not yet checked: IntelliJ import, `runServer`, the Mods screen by eye.
