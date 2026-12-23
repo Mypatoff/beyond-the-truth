@@ -1,6 +1,7 @@
 package io.github.mypatoff.beyondthetruth;
 
 import com.mojang.logging.LogUtils;
+import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
@@ -30,6 +31,12 @@ public final class BeyondTheTruth {
         ModItems.ITEMS.register(modBus);
         modBus.addListener(ModItems::addToCreativeTabs);
         NeoForge.EVENT_BUS.addListener(StartingItems::onPlayerJoin);
+
+        ModData.ATTACHMENTS.register(modBus);
+        modBus.addListener(KillCounter::registerMessages);
+        NeoForge.EVENT_BUS.addListener(KillCounter::onPlayerJoin);
+        // LOWEST: heard last, so that a death another mod has called off is not counted.
+        NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST, KillCounter::onDeath);
 
         JavaExercises.run(); // Step 0.2
     }
