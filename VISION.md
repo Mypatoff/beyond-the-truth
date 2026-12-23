@@ -1,6 +1,6 @@
-# Two Houses: vision
+# Beyond The Truth: vision
 
-Working title. Written 2026-12-24, as a Minecraft mod. The story lives in `STORY.md`; every choice and its reason lives in `DECISIONS.md`; the order of work lives in `ROADMAP.md`.
+Written 2026-12-24, as a Minecraft mod. The story lives in `STORY.md`; every choice and its reason lives in `DECISIONS.md`; the order of work lives in `ROADMAP.md`.
 
 ## The game in one paragraph
 

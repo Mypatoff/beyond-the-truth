@@ -2,7 +2,7 @@
 
 Written 2026-12-24 so that no later session has to read the pack again.
 
-**The rule:** Two Houses is now a Minecraft mod with a small pack of its own (see `DECISIONS.md` A1 and A2). From this pack we take mechanics and structure, and nothing else: no names, characters, story text, quest text or settings files. Some of the same mods may join our pack, each downloaded from its own page; nothing is copied out of them into our mod. The pack's own names appear below only to say where a mechanic was found.
+**The rule:** Beyond The Truth is now a Minecraft mod with a small pack of its own (see `DECISIONS.md` A1 and A2). From this pack we take mechanics and structure, and nothing else: no names, characters, story text, quest text or settings files. Some of the same mods may join our pack, each downloaded from its own page; nothing is copied out of them into our mod. The pack's own names appear below only to say where a mechanic was found.
 
 ## Where it is
 
@@ -76,7 +76,7 @@ Loot depends on enemy level. Enemies at 400 to 749 drop reforging materials; abo
 - **Difficulty is partly chosen.** Seven wearable trinkets each make the game harder in one way in return for better loot. Another item lowers the world level.
 - The world also steps up at three fixed moments: at the start, on first entering another dimension, and after a milestone boss.
 
-Two Houses turns this per-player level into one rank for the whole world, drops the regional level, and keeps the 30-kill start and the 2000 cap. See `DECISIONS.md`.
+Beyond The Truth turns this per-player level into one rank for the whole world, drops the regional level, and keeps the 30-kill start and the 2000 cap. See `DECISIONS.md`.
 
 ## Character builds
 
@@ -120,7 +120,7 @@ Two Houses turns this per-player level into one rank for the whole world, drops 
 
 Third-person camera, melee combos that depend on the direction of movement, dodge rolls, many weapon types with their own move sets, and spells on hotkeys.
 
-## What Two Houses does not copy
+## What Beyond The Truth does not copy
 
 - The level-by-distance rule. World rank replaces it.
 - The regional hostility level.
@@ -133,7 +133,7 @@ The reasons are in `DECISIONS.md`.
 
 ## The pack as a guide to mods
 
-The pack runs on Minecraft 1.20.1 with Forge; Two Houses uses 1.21.1 with NeoForge, so each mod has to be found again for that version. The pack is still the best list of what exists. The kinds of mod it uses for the pillars we borrow:
+The pack runs on Minecraft 1.20.1 with Forge; Beyond The Truth uses 1.21.1 with NeoForge, so each mod has to be found again for that version. The pack is still the best list of what exists. The kinds of mod it uses for the pillars we borrow:
 
 | Pillar | What the pack uses |
 |---|---|

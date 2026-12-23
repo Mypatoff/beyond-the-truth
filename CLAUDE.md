@@ -1,6 +1,6 @@
-# Two Houses: guide for Claude
+# Beyond The Truth: guide for Claude
 
-Two Houses (working title) is the author's own co-op RPG, built as a Minecraft mod plus a small pack of existing mods. It is a long project that spans many sessions, and you will not remember earlier ones. These files are your memory. Read them before doing anything.
+Beyond The Truth is the author's own co-op RPG, built as a Minecraft mod plus a small pack of existing mods. It is a long project that spans many sessions, and you will not remember earlier ones. These files are your memory. Read them before doing anything.
 
 ## Read first, in this order
 
@@ -36,7 +36,7 @@ Write it for a reader who knows nothing about this session: the stage and step, 
 
 ## The project in brief
 
-- **Form:** one mod of our own (`mod/`, mod id `twohouses`) plus a pack of existing mods (`pack/`), under about 60 mods.
+- **Form:** one mod of our own (`mod/`, mod id `beyondthetruth`) plus a pack of existing mods (`pack/`), under about 60 mods.
 - **Platform:** Minecraft 1.21.1 on NeoForge, Java 21. One version only until the story is complete.
 - **Ours:** aura and mana, world rank, gear levels, curses, defeat without death, the story and its people, the bosses, Lowmere, the houses' lands, the Hollows, the Void, races, oaths, cores.
 - **Borrowed:** melee, camera, quest book, cooking, fishing, colonies, dragons, fast travel, the Aether, the Twilight Forest.

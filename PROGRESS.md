@@ -1,4 +1,4 @@
-# Two Houses: progress
+# Beyond The Truth: progress
 
 The one place that records where the work stands. Update it every session (see `CLAUDE.md`).
 
@@ -6,7 +6,7 @@ The one place that records where the work stands. Update it every session (see `
 
 - **Stage:** 0, Foundations (`stages/stage-00.md`).
 - **Step:** none started.
-- **State:** planning is complete. No code exists. There is no `mod/`, `pack/` or `notes/` folder yet. Git is set up and pushed to the public repo `github.com/Mypatoff/two-houses`, with `LICENSE`, `NOTICE.md` and `README.md`.
+- **State:** planning is complete. No code exists. There is no `mod/`, `pack/` or `notes/` folder yet. Git is set up and pushed to the public repo `github.com/Mypatoff/beyond-the-truth`, with `LICENSE`, `NOTICE.md` and `README.md`.
 
 ## Waiting on the author
 
@@ -28,6 +28,7 @@ The one place that records where the work stands. Update it every session (see `
 
 Newest first.
 
+- **2026-12-24:** the author named the game Beyond The Truth. Mod id is now `beyondthetruth`, the repo `beyond-the-truth`, the project folder `btt`.
 - **2026-12-24:** at the author's request, created the public GitHub repo and pushed. Added the licence files and a short README.
 - **2026-12-24:** `CLAUDE.md` and this file created. Progress moved here from `ROADMAP.md`.
 - **2026-12-24:** the author asked to keep the Nether, the End, the Aether and the Twilight Forest, and to add plot worlds and a Void. `DECISIONS.md` H2 and H3 rewritten; the Void became Stage 7.

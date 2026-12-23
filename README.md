@@ -1,4 +1,4 @@
-# Two Houses (working title)
+# Beyond The Truth
 
 A co-op RPG about sword aura and mana magic, built as a Minecraft mod plus a small pack of existing mods, for Minecraft 1.21.1 on NeoForge.
 

@@ -19,9 +19,9 @@ Each step ends with the game running and comes with a note in `notes/`. Steps ma
 ### 0.1 The development setup
 
 - Install Java 21 and an editor made for Java (IntelliJ IDEA Community).
-- Create the mod project in `mod/` from NeoForge's template for 1.21.1. Mod id: `twohouses`.
+- Create the mod project in `mod/` from NeoForge's template for 1.21.1. Mod id: `beyondthetruth`.
 - Git, the GPL licence file, the notice that story and art are reserved, a short README.
-- **Runs:** Minecraft starts from the editor with an empty mod named Two Houses in its mod list.
+- **Runs:** Minecraft starts from the editor with an empty mod named Beyond The Truth in its mod list.
 - **Learned:** what Gradle does, how a Java project is laid out, how to start and stop the game from the editor.
 
 ### 0.2 Java for someone who knows C#

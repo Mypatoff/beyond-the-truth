@@ -60,7 +60,7 @@ A group of friends chooses races, lives through the night the ring cracks, and p
 
 **2.18 Play it, measure it.** A full play of Act 1 with friends. The laptop budget.
 
-**2.19 First public release.** Pages on the mod sites, marked as an early version, with the real title.
+**2.19 First public release.** Pages on the mod sites, marked as an early version, under the name Beyond The Truth.
 
 ## Finished when
 

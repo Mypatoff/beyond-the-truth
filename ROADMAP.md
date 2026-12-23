@@ -1,4 +1,4 @@
-# Two Houses: roadmap
+# Beyond The Truth: roadmap
 
 Written 2026-12-24, for the Minecraft mod. Read `VISION.md` and `DECISIONS.md` first.
 
@@ -130,7 +130,6 @@ Moving to a newer Minecraft version, affixes and reforging, wave arenas, more Ho
 |---|---|
 | Who makes the creature models | Before Stage 2's bosses |
 | Final names of the first three races | During Stage 2 |
-| The real title | Before the public release at the end of Stage 2 |
 
 ## The author's own jobs
 

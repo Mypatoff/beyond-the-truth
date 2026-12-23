@@ -1,4 +1,4 @@
-# Two Houses: decisions
+# Beyond The Truth: decisions
 
 Written 2026-12-24. Every choice made so far, who made it, and why.
 
@@ -56,6 +56,10 @@ The exact mods are chosen in Stage 0. Builds for 1.21.1 were found for Better Co
 | `archive/` | The standalone plan |
 
 **A12. Performance budget.** (Claude) On the author's laptop: 60 fps at 1080p with a render distance of 10 chunks, running the pack and hosting for four players, with Minecraft given no more than 6 GB of memory. Measured at the end of every stage.
+
+**A13. The title is Beyond The Truth.** (Author, 2026-12-24) It replaces the working title "Two Houses". "Beyond the End" was considered and dropped because a modpack already has that name.
+
+**A14. Mod id `beyondthetruth`.** (Claude) It follows the title. It is changed now, before any code or saved world depends on it. The author can overrule this.
 
 ## B. How the mod is built
 
@@ -268,7 +272,6 @@ The cost is small on purpose. Late joiners in a high-rank world will fall often.
 
 | Question | Decide by |
 |---|---|
-| The real title | Before the first public release (end of Stage 2) |
 | Who makes the creature models | Before Stage 2's bosses |
 | Final names of the first three races | During Stage 2 |
 | The list of oaths | Stage 3 |
@@ -283,3 +286,4 @@ The cost is small on purpose. Late joiners in a high-rank world will fall often.
 - **2026-12-24, morning:** planned as a standalone game in Rust with Bevy. See `archive/standalone-rust/`.
 - **2026-12-24, later:** the author chose to build a Minecraft mod, saying the standalone game seemed an unrealistic dream for a first game. Sections A, B and C were rewritten. Sections D to K kept their gameplay decisions, changed only where Minecraft or an existing mod now does the work: stamina was dropped, the Nether and End were closed (reversed later the same day), levels moved into the damage calculation, holds and dragons moved to existing mods, and story people became shared with personal dialogue.
 - **2026-12-24, later still:** the author asked to keep the Nether, the End, the Aether and the Twilight Forest, to add worlds for the plot, and to add a Void for the highest bosses. H2 and H3 were rewritten. The Nether and the End are open again. Two bishops' seats moved into borrowed worlds, two Hollows stay as worlds of our own, and the Void became the endgame.
+- **2026-12-24, title:** the author named the game Beyond The Truth. A13 and A14 were added and the title left the open list.

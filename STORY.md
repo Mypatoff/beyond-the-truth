@@ -1,4 +1,4 @@
-# Two Houses (working title)
+# Beyond The Truth
 
 A world of sword aura and mana magic.
 
@@ -140,7 +140,6 @@ One curse is the greatest: it makes the player immortal. It cannot be removed ex
 
 ## Still open
 
-- Real title
 - How the endless world is laid out around Lowmere, and how the story's other places are generated
 - How Ash's story becomes the story of any player's own character
 - The races
