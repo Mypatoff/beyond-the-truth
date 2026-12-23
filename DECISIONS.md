@@ -61,6 +61,8 @@ The exact mods, their versions and licences are in `pack/MODS.md`, checked in St
 
 **A14. Mod id `beyondthetruth`.** (Claude) It follows the title. It is changed now, before any code or saved world depends on it. The author can overrule this.
 
+**A15. Java package `io.github.mypatoff.beyondthetruth`.** (Claude) Java names packages after a web address the author controls, and the GitHub account is the one we have. Changing it later only renames folders.
+
 ## B. How the mod is built
 
 **B1. The server decides; the client shows.** (Claude) Every rule runs on the server: ranks, damage, curses, world rank, story. The client sends what the player wants to do and draws what the server reports. Minecraft works this way already, and following it keeps the mod correct in multiplayer from the first day.
@@ -288,3 +290,4 @@ The cost is small on purpose. Late joiners in a high-rank world will fall often.
 - **2026-12-24, later still:** the author asked to keep the Nether, the End, the Aether and the Twilight Forest, to add worlds for the plot, and to add a Void for the highest bosses. H2 and H3 were rewritten. The Nether and the End are open again. Two bishops' seats moved into borrowed worlds, two Hollows stay as worlds of our own, and the Void became the endgame.
 - **2026-12-24, title:** the author named the game Beyond The Truth. A13 and A14 were added and the title left the open list.
 - **2026-12-24, mod check:** A5 now points to `pack/MODS.md` and names the mods chosen where there was a choice.
+- **2026-12-24, step 0.1:** A15 added when the mod project was created.
