@@ -33,7 +33,7 @@ Written 2026-12-24. Every choice made so far, who made it, and why.
 | Races, oaths, cores, elite traits | The Aether and the Twilight Forest |
 | | Extra equipment slots, recipe viewer, performance |
 
-The exact mods are chosen in Stage 0. Builds for 1.21.1 were found for Better Combat, FTB Quests, GeckoLib, Farmer's Delight, MineColonies, Sodium, The Aether, The Twilight Forest, and a community edition of Ice and Fire. The dodge-roll mod was not confirmed and needs a check.
+The exact mods, their versions and licences are in `pack/MODS.md`, checked in Stage 0 step 0.3. A mod for 1.21.1 was found for every pillar. The choices where there was more than one: Combat Roll for the dodge roll, Shoulder Surfing Reloaded for the camera (MIT and still updated, unlike Better Third Person), Tide 2 for fishing, and Accessories for equipment slots because the Aether already brings it. (Claude) The author can overrule any of them.
 
 **A6. Not used, although the inspiring pack has them.** (Claude) A hostility mod (world rank is ours), an origins mod (races are ours), spell mods (mana is ours), a skill tree mod, and an affix mod. Each would bring its own version of something that is the centre of our game.
 
@@ -287,3 +287,4 @@ The cost is small on purpose. Late joiners in a high-rank world will fall often.
 - **2026-12-24, later:** the author chose to build a Minecraft mod, saying the standalone game seemed an unrealistic dream for a first game. Sections A, B and C were rewritten. Sections D to K kept their gameplay decisions, changed only where Minecraft or an existing mod now does the work: stamina was dropped, the Nether and End were closed (reversed later the same day), levels moved into the damage calculation, holds and dragons moved to existing mods, and story people became shared with personal dialogue.
 - **2026-12-24, later still:** the author asked to keep the Nether, the End, the Aether and the Twilight Forest, to add worlds for the plot, and to add a Void for the highest bosses. H2 and H3 were rewritten. The Nether and the End are open again. Two bishops' seats moved into borrowed worlds, two Hollows stay as worlds of our own, and the Void became the endgame.
 - **2026-12-24, title:** the author named the game Beyond The Truth. A13 and A14 were added and the title left the open list.
+- **2026-12-24, mod check:** A5 now points to `pack/MODS.md` and names the mods chosen where there was a choice.
