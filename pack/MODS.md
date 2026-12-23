@@ -55,6 +55,7 @@ What these bring with them:
 | Mod | Also needs |
 |---|---|
 | FTB Quests | FTB Library 2101.1.41 and FTB Teams 2101.1.12 (CurseForge, all rights reserved), Architectury API 13.0.12 (LGPL-3.0). FTB XMod Compat 21.1.15 is optional, for showing recipes from JEI |
+| Tide 2 | Cloth Config (already in the pack) |
 | JEI | MezzConfig and MezzConfigGUI (both MIT, both beta; JEI changed to them recently, so pick the JEI version again at Stage 2) |
 | The Aether | oωo (owo-lib) 0.12.15.6-beta.1 (MIT). Accessories and Cumulus are inside the Aether's file |
 | Waystones | Balm 21.0.68 (all rights reserved; modpacks allowed) |
