@@ -2,9 +2,9 @@
 
 Checked **2026-12-24** for Minecraft **1.21.1** on **NeoForge**. Versions move; check again before relying on one.
 
-**Not yet run together.** This list says what exists. Step 0.4 is the first time any of it starts.
+**Run together:** the 12 mods in the pack now, with our mod, started and worked on the laptop (step 0.4). Nothing under "later stages" has been run.
 
-**NeoForge:** the newest 1.21.1 build on `maven.neoforged.net` was **21.1.268**. Use 21.1.262 or newer: Sodium refuses to load on anything older.
+**NeoForge:** the newest 1.21.1 build on `maven.neoforged.net` was **21.1.268**. The pack and our mod both use it. (Sodium alone would need 21.1.262.)
 
 ## In the pack now (Stages 0 and 1)
 
@@ -66,7 +66,7 @@ All of it together is about 36 mods, well under the limit of 60.
 
 ## Why these, where there was a choice
 
-- **Camera: Shoulder Surfing Reloaded,** not Better Third Person (which the inspiring pack uses). It is MIT and was updated this month; Better Third Person is all rights reserved and its 1.21.1 build dates from 2024-10-22. The two cannot be installed together. Leawind's Third Person only has a beta. How the camera *feels* is untested: try it in step 0.4 and overrule if it is wrong.
+- **Camera: Shoulder Surfing Reloaded,** not Better Third Person (which the inspiring pack uses). It is MIT and was updated this month; Better Third Person is all rights reserved and its 1.21.1 build dates from 2024-10-22. The two cannot be installed together. Leawind's Third Person only has a beta. It starts over the right shoulder, not dead centre. How it *feels* is for you to judge; overrule if it is wrong.
 - **Roll: Combat Roll.** It exists for 1.21.1, so we do not write our own. It has attributes for roll recharge, distance and count, which the Weariness curse and the Kitefolk can use.
 - **Melee: Better Combat.** Same author as the roll, and both use the same animation library. A weapon of ours gets its moves from a small data file, `data/beyondthetruth/weapon_attributes/<item>.json` containing `{"parent": "bettercombat:sword"}`.
 - **Fishing: Tide 2.** It adds many kinds of fish, which the fish collections need. Aquaculture 2 (all rights reserved) also works; Stardew Fishing mainly changes how catching plays.

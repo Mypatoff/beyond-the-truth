@@ -1,0 +1,13 @@
+name = "Beyond The Truth"
+author = "Beyond The Truth"
+version = "0.0.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "d534e9b0bf80193d37ccf975b37144b3eeca04de7e33f3d7fc5aade50834c880"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
