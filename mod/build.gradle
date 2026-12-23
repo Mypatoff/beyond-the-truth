@@ -1,0 +1,79 @@
+// How the mod is built and run. Gradle does the job that `dotnet build` and a .csproj do in C#.
+// Started from NeoForge's template (MDK-1.21.1-ModDevGradle), with what we do not use yet removed.
+
+plugins {
+    id 'java-library'
+    // NeoForge's Gradle plugin: downloads Minecraft, adds NeoForge to it, and gives us the run tasks.
+    id 'net.neoforged.moddev' version '2.0.151'
+    // Lets IntelliJ IDEA understand the project.
+    id 'idea'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+// Minecraft 1.21.1 runs on Java 21, whatever Java the computer uses for other things.
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = project.neo_version
+
+    parchment {
+        mappingsVersion = project.parchment_mappings_version
+        minecraftVersion = project.parchment_minecraft_version
+    }
+
+    // Each run becomes a task: runClient, runServer, runGameTestServer.
+    runs {
+        client {
+            client()
+        }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+        // Runs the tests inside a real world and exits (used from step 0.10).
+        gameTestServer {
+            type = "gameTestServer"
+        }
+        configureEach {
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+            logLevel = org.slf4j.event.Level.INFO
+        }
+    }
+
+    // Tells the game which source files make up our mod.
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+// neoforge.mods.toml is a template: the ${...} words in it are filled in from gradle.properties.
+var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
+    var replaceProperties = [
+            minecraft_version_range: minecraft_version_range,
+            neo_version            : neo_version,
+            loader_version_range   : loader_version_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+    ]
+    inputs.properties replaceProperties
+    expand replaceProperties
+    from "src/main/templates"
+    into "build/generated/sources/modMetadata"
+}
+sourceSets.main.resources.srcDir generateModMetadata
+// Also fill it in whenever the editor reloads the project.
+neoForge.ideSyncTask generateModMetadata
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

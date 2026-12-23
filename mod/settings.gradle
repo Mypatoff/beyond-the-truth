@@ -1,0 +1,14 @@
+// Read by Gradle before anything else: where to find build plugins.
+
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+    }
+}
+
+plugins {
+    // Lets Gradle download a Java 21 JDK by itself if the computer has none.
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
+
+rootProject.name = 'beyondthetruth'
