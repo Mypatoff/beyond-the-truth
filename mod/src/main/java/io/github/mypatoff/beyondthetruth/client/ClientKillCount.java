@@ -6,15 +6,21 @@ package io.github.mypatoff.beyondthetruth.client;
  */
 public final class ClientKillCount {
     private static int kills;
+    private static boolean highlighted;
 
     private ClientKillCount() {
     }
 
-    public static void set(int value) {
-        kills = value;
+    public static void set(int count, boolean highlight) {
+        kills = count;
+        highlighted = highlight;
     }
 
     static int get() {
         return kills;
+    }
+
+    static boolean highlighted() {
+        return highlighted;
     }
 }

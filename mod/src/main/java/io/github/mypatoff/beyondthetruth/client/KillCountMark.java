@@ -11,6 +11,7 @@ import net.neoforged.neoforge.client.event.RegisterGuiLayersEvent;
 /** The small mark in the corner of the screen. */
 final class KillCountMark {
     private static final int WHITE = 0xFFFFFF;
+    private static final int GOLD = 0xFFAA00;
 
     private KillCountMark() {
     }
@@ -28,6 +29,6 @@ final class KillCountMark {
             return;
         }
         Component text = Component.translatable("hud." + BeyondTheTruth.MOD_ID + ".kills", ClientKillCount.get());
-        graphics.drawString(minecraft.font, text, 4, 4, WHITE);
+        graphics.drawString(minecraft.font, text, 4, 4, ClientKillCount.highlighted() ? GOLD : WHITE);
     }
 }
