@@ -6,6 +6,7 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.common.NeoForge;
+import net.neoforged.neoforge.event.AddReloadListenerEvent;
 import org.slf4j.Logger;
 
 /**
@@ -34,9 +35,11 @@ public final class BeyondTheTruth {
 
         ModData.ATTACHMENTS.register(modBus);
         modBus.addListener(KillCounter::registerMessages);
-        NeoForge.EVENT_BUS.addListener(KillCounter::onPlayerJoin);
+        NeoForge.EVENT_BUS.addListener(KillCounter::onDataSync);
         // LOWEST: heard last, so that a death another mod has called off is not counted.
         NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST, KillCounter::onDeath);
+        NeoForge.EVENT_BUS.addListener((AddReloadListenerEvent event) ->
+                event.addListener(new KillMarkSettings.Loader()));
 
         JavaExercises.run(); // Step 0.2
     }

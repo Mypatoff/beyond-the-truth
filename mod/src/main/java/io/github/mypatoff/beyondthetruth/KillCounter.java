@@ -3,8 +3,8 @@ package io.github.mypatoff.beyondthetruth;
 import io.github.mypatoff.beyondthetruth.client.ClientKillCount;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.monster.Enemy;
+import net.neoforged.neoforge.event.OnDatapackSyncEvent;
 import net.neoforged.neoforge.event.entity.living.LivingDeathEvent;
-import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 import net.neoforged.neoforge.network.PacketDistributor;
 import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
 
@@ -17,7 +17,7 @@ final class KillCounter {
     static void registerMessages(RegisterPayloadHandlersEvent event) {
         event.registrar("1") // change the number if a message changes, so old and new cannot mix
                 .playToClient(KillCountPayload.TYPE, KillCountPayload.CODEC,
-                        (payload, context) -> ClientKillCount.set(payload.kills()));
+                        (payload, context) -> ClientKillCount.set(payload.kills(), payload.highlighted()));
     }
 
     static void onDeath(LivingDeathEvent event) {
@@ -29,11 +29,12 @@ final class KillCounter {
         }
     }
 
-    /** A client that has just joined knows nothing yet. */
-    static void onPlayerJoin(PlayerEvent.PlayerLoggedInEvent event) {
-        if (event.getEntity() instanceof ServerPlayer player) {
-            send(player);
-        }
+    /**
+     * Fires for a player who joins, who knows nothing yet, and for everyone after /reload,
+     * because the data file may have changed.
+     */
+    static void onDataSync(OnDatapackSyncEvent event) {
+        event.getRelevantPlayers().forEach(KillCounter::send);
     }
 
     private static void send(ServerPlayer player) {
@@ -42,6 +43,8 @@ final class KillCounter {
         if (!player.connection.hasChannel(KillCountPayload.TYPE)) {
             return;
         }
-        PacketDistributor.sendToPlayer(player, new KillCountPayload(player.getData(ModData.KILLS)));
+        int kills = player.getData(ModData.KILLS);
+        boolean highlighted = kills >= KillMarkSettings.current().highlightAt();
+        PacketDistributor.sendToPlayer(player, new KillCountPayload(kills, highlighted));
     }
 }
