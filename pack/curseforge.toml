@@ -1,0 +1,62 @@
+# CurseForge's numbers for each mod. Written by `curseforge.py numbers`; do not edit.
+# sha512 is the file they were matched to, so that a changed mod is noticed.
+
+[better-combat]
+project-id = 639842
+file-id = 8430183
+sha512 = "db24730a42ae7e2dd546ee031d2f5e0dd6f9896418417a529fa21a44121761ebb29c8b8299db8f20500f7497f7b60a7d793b66c93abf37a8ea0aa3edafd80eb6"
+
+[cloth-config]
+project-id = 348521
+file-id = 10271212
+sha512 = "4060291c22073df88e5f79e5f458dc9f3b98ac70d4ea4f13f18bf774a8b18edba7e4c2cb7d9a6ecde28e688164fac9d4e61296f1fc1df28ac80576337392e1ac"
+
+[combat-roll]
+project-id = 678036
+file-id = 7348018
+sha512 = "2f75b0865c6f342bc7f0fe8abb6e161befae64dd23ad73bc2ed5b6aa892055ee886d63d061afa9323f3056c5ba39621226b712d2435168c5fb8f856cebd27c16"
+
+[entityculling]
+project-id = 448233
+file-id = 10144400
+sha512 = "4cf3d3ff4ff604d40ad8695dbcda02c1bf1663a0674747f34182c2d7a06f3bcafd47719a9a434b0166f9035163037d7bac27ba5ab99003c84e5cb911d08e5e2f"
+
+[ferrite-core]
+project-id = 429235
+file-id = 7524151
+sha512 = "19af89a2075bb10a63884fa853ebf84b02c79dc3242430ecdad056fd764fdcde367a7303276b329df01b0736e2ef264c5d80c7dc92c6aebd244f556a230bb417"
+
+[immediatelyfast]
+project-id = 686911
+file-id = 9165518
+sha512 = "c115cad7b060373fc597aae08c685e2d56f173b88b792a4a2c229e222f8da293b99865e9553cf716483d3c3d6a18f31c51c5dd55be22d4625ed2c962d7b94fd0"
+
+[lithium]
+project-id = 360438
+file-id = 8330365
+sha512 = "2735da2088b88a8bdcd4ad02a2b6fffbfd3925557cefd4fa54b5477dfb9e582ea7f521300c060f57dff1325dd21bff276b7333363ad3371ed6893e3de9eca9cd"
+
+[modernfix]
+project-id = 790626
+file-id = 10532220
+sha512 = "d676d74819aafe9876d61273bd95a9428d38101f81ad9f8ba1ddcc04d612242661b26e1852e1cbaa0cc294ca923376ef98eef18e8b9e6a92caa533b664d39cda"
+
+[playeranimator]
+project-id = 658587
+file-id = 7389814
+sha512 = "fc00450fb6c95ec1779021bdc726122dacb5915c6baddaacc981cd221b01b8db35f2a0dfde5d6fa6766d877266dc82f58854f571ea53cc5c4d468b80e1548a5f"
+
+[shoulder-surfing-reloaded]
+project-id = 243190
+file-id = 10252020
+sha512 = "52e5f13afac823f2ff35d4d69ea7a37ffe6ceda62707589fb6c0f36b458d15ca56bcf1ef82ee9b237c90a1dc4616068625f4a2e0d21eb13f117e7c2bda8c6d63"
+
+[sodium]
+project-id = 394468
+file-id = 10139633
+sha512 = "6908e26136de93527135ac8985e2db6908a44f4d6177caae384a435a9cc1ca5f8f9bea8caa074ccee683284c5ee3512d30129011ae990eebacdab7a5ef8715a4"
+
+[spark]
+project-id = 361579
+file-id = 6225208
+sha512 = "f86ce34f2759c69df82578c397ff55b666c84626229a98f598458b960c21b38c95d6bfef4772af7f963c4f4868e5e2d9aef6b99c1d51bab55bf45e0e6e6b5ed4"
