@@ -20,7 +20,7 @@ Three sessions work on this at once. Each step is one pull request into `main`.
 
 ## Waiting on the author
 
-- Not blocking: `sudo pacman -S jdk21-openjdk intellij-idea-oss` (Java 21 and the editor). Until then the build fetches its own Java 21.
+Nothing. Java 21 and IntelliJ are installed (`/usr/lib/jvm/java-21-openjdk`; Java 17 and 27 are also present).
 
 On 2026-12-24 the author told the sessions to build according to the plan.
 
