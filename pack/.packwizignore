@@ -5,3 +5,4 @@
 *.mrpack
 *.py
 /bench/
+curseforge.toml
