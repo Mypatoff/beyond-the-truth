@@ -5,8 +5,8 @@ The one place that records where the work stands. Update it every session (see `
 ## Now
 
 - **Stage:** 0, Foundations (`stages/stage-00.md`).
-- **Step:** 0.1 to 0.4 done. Next: 0.5 (`arm2`) and 0.6 (`arm1`).
-- **State:** `pack/MODS.md` names a mod for every borrowed pillar. `mod/` builds and runs on NeoForge 21.1.268; it only logs that it loaded (see `notes/step-0.1.md`). The pack in `pack/` (12 mods) runs with our mod. To play it: `python3 pack/sync-mods.py mod/run`, then `./gradlew runClient` in `mod/`. Repo: `github.com/Mypatoff/beyond-the-truth` (public).
+- **Step:** 0.1 to 0.4, 0.6, 0.7, 0.8 and 0.10 done. Left: 0.5 (`arm2`) and 0.9 (`arm1`: automatic builds first; the server waits for the author).
+- **State:** `pack/MODS.md` names a mod for every borrowed pillar. `mod/` builds and runs on NeoForge 21.1.268; a new player gets the practice sword, the server counts monster kills and shows the number, and 4 in-game tests pass (`./gradlew runGameTestServer`). The pack in `pack/` (12 mods) runs with our mod. To play it: `python3 pack/sync-mods.py mod/run`, then `./gradlew runClient` in `mod/`. Repo: `github.com/Mypatoff/beyond-the-truth` (public).
 
 ## Who is doing what
 
@@ -20,8 +20,10 @@ Three sessions work on this at once. Each step is one pull request into `main`.
 
 ## Waiting on the author
 
+- **A time for the measurement (0.5).** About 25 minutes with the laptop left alone; it opens full screen. `arm2` is asking.
+- **Minecraft's EULA,** which the author has to accept before a server can run (0.9).
 - Not blocking: open `mod/` in IntelliJ and check that it imports (`notes/step-0.1.md`). Java 21 and IntelliJ are installed.
-- Yours when you have time: the three Java exercises (`notes/step-0.2.md`).
+- Yours when you have time: the three Java exercises (`notes/step-0.2.md`) and the silver ring (`notes/step-0.6.md`).
 - Camera: it starts over the right shoulder, while the stage goal says "behind the character". Compare and choose (`notes/stage0-step4.md`).
 
 On 2026-12-24 the author told the sessions to build according to the plan.
@@ -29,11 +31,13 @@ On 2026-12-24 the author told the sessions to build according to the plan.
 ## Next
 
 1. Step 0.5: the first measurement on the laptop.
-2. Step 0.6: the first item, the notched practice sword.
+2. Step 0.9: automatic builds, then a server and a friend.
+3. Then check `stages/stage-00.md` "Finished when" and write the next stage's file.
 
 ## Known open points
 
-- Not yet tried: importing the exported pack into a launcher, a dedicated server.
+- Not yet tried: importing the exported pack into a launcher, a dedicated server, two players, a wrong or missing data file.
+- Dying drops the practice sword (keeping items is step 1.8), and a despawned one is not given back. Its texture is a placeholder.
 - Do not use `packwiz curseforge export` yet: it copies other people's mod files into the zip (`pack/README.md`).
 - FTB Quests, The Twilight Forest and MineColonies are on CurseForge only.
 - The Aether brings the Accessories slot mod; prefer it over Curios.
@@ -43,6 +47,7 @@ On 2026-12-24 the author told the sessions to build according to the plan.
 
 Newest first.
 
+- **2026-12-24:** steps 0.6, 0.7, 0.8 and 0.10 merged (PRs #5 to #8).
 - **2026-12-24:** steps 0.2 (PR #3) and 0.4 (PR #4) merged.
 - **2026-12-24:** step 0.1 merged (PR #2). Not yet checked: IntelliJ import, `runServer`, the Mods screen by eye.
 - **2026-12-24:** step 0.3 merged (PR #1). The dodge roll is Combat Roll.
