@@ -48,7 +48,8 @@ record KillMarkSettings(int highlightAt) {
             current = DEFAULT;
             JsonElement json = files.get(FILE);
             if (json == null) {
-                LOGGER.error("{} is missing; using {}", FILE, DEFAULT);
+                // Minecraft also leaves out a file that is not valid JSON, after logging why.
+                LOGGER.error("{} is missing or is not valid JSON; using {}", FILE, DEFAULT);
                 return;
             }
             DataResult<KillMarkSettings> result = CODEC.parse(JsonOps.INSTANCE, json);
